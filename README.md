@@ -2,6 +2,9 @@
 [![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/rongt9161-oss/makefun-micro-laugh-off/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 [![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/rongt9161-oss/makefun-micro-laugh-off/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
-# The One-Line Laugh-Off
+# The One-Line Laugh-Off — entry
 
-Entry for the make.fun bounty [The One-Line Laugh-Off](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9). `main.py` (Python 3.13, standard library only) writes the entry text to `/output/entry.txt`.
+Entry for the make.fun bounty **"The One-Line Laugh-Off"**
+(competition `u-kangdanker-the-one-line-laugh-off-2ad8b2c9`).
+
+`main.py` (Python 3.13, stdlib only) writes the entry text to `/output/entry.txt`.
